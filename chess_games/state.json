@@ -1,5 +1,5 @@
 {
-  "fen": "4r1k1/1p3pb1/1q1p1np1/pNpP1r1p/P1P4Q/1B3P2/1P4PP/R4R1K w - - 2 24",
+  "fen": "4r1k1/1p3pb1/1q1p1np1/pNpP1r1p/P1P4Q/5P2/1PB3PP/R4R1K b - - 3 24",
   "moves": [
     {
       "type": "move",
@@ -230,10 +230,15 @@
       "type": "move",
       "uci": "d8e8",
       "player": "Krzys3n"
+    },
+    {
+      "type": "move",
+      "uci": "b3c2",
+      "player": "Mniok"
     }
   ],
   "leaderboard": {
-    "Mniok": 23,
+    "Mniok": 24,
     "Shiro99x": 1,
     "Zafkieli": 1,
     "uriel346as": 1,
@@ -248,7 +253,7 @@
     "draws": 0,
     "guests": 0
   },
-  "board_image": "chess_images/board_46_d8e8_10c879f9.png",
+  "board_image": "chess_images/board_47_b3c2_07bfbaeb.png",
   "surrender_votes_count": 0,
   "last_surrender_voter": null,
   "game_number": 2

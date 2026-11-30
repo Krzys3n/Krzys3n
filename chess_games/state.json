@@ -1,5 +1,5 @@
 {
-  "fen": "3qr3/1p3p1k/3p1npb/pNpPr1Pp/P1P2Q2/5P2/1PB4P/2R2R1K b - - 0 28",
+  "fen": "3qr3/1p3p1k/3p1np1/pNpPr1bp/P1P2Q2/5P2/1PB4P/2R2R1K w - - 0 29",
   "moves": [
     {
       "type": "move",
@@ -275,6 +275,11 @@
       "type": "move",
       "uci": "g4g5",
       "player": "Darkherring"
+    },
+    {
+      "type": "move",
+      "uci": "h6g5",
+      "player": "Krzys3n"
     }
   ],
   "leaderboard": {
@@ -293,7 +298,7 @@
     "draws": 0,
     "guests": 0
   },
-  "board_image": "chess_images/board_55_g4g5_ef574ff4.png",
+  "board_image": "chess_images/board_56_h6g5_1bb5d7da.png",
   "surrender_votes_count": 0,
   "last_surrender_voter": null,
   "game_number": 2

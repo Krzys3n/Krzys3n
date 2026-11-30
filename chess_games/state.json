@@ -1,5 +1,5 @@
 {
-  "fen": "3qr3/1p3p1k/3p1npb/pNpPr2p/P1P2QP1/5P2/1PB4P/2R2R1K w - - 1 28",
+  "fen": "3qr3/1p3p1k/3p1npb/pNpPr1Pp/P1P2Q2/5P2/1PB4P/2R2R1K b - - 0 28",
   "moves": [
     {
       "type": "move",
@@ -270,6 +270,11 @@
       "type": "move",
       "uci": "g7h6",
       "player": "Krzys3n"
+    },
+    {
+      "type": "move",
+      "uci": "g4g5",
+      "player": "Darkherring"
     }
   ],
   "leaderboard": {
@@ -281,14 +286,14 @@
     "jbuczkowski-naoko": 1,
     "quetzelcoatlus": 2,
     "roscoe-sincero-sys": 4,
-    "Darkherring": 1
+    "Darkherring": 2
   },
   "score": {
     "owner": 1,
     "draws": 0,
     "guests": 0
   },
-  "board_image": "chess_images/board_54_g7h6_8d832c22.png",
+  "board_image": "chess_images/board_55_g4g5_ef574ff4.png",
   "surrender_votes_count": 0,
   "last_surrender_voter": null,
   "game_number": 2

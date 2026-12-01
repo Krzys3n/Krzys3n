@@ -31,7 +31,7 @@ YouTube creator | Chess player | Gamer | Tech enthusiast
 | **H4** | [H3](https://github.com/Krzys3n/Krzys3n/issues/new?title=chess%3A%20h4h3&body=Chess%20move%3A%20%60h4h3%60%0A%0AClick%20%2A%2ACreate%20new%20issue%2A%2A%20to%20play%20this%20move.) |
 | **H7** | [H8](https://github.com/Krzys3n/Krzys3n/issues/new?title=chess%3A%20h7h8&body=Chess%20move%3A%20%60h7h8%60%0A%0AClick%20%2A%2ACreate%20new%20issue%2A%2A%20to%20play%20this%20move.), [G8](https://github.com/Krzys3n/Krzys3n/issues/new?title=chess%3A%20h7g8&body=Chess%20move%3A%20%60h7g8%60%0A%0AClick%20%2A%2ACreate%20new%20issue%2A%2A%20to%20play%20this%20move.), [G7](https://github.com/Krzys3n/Krzys3n/issues/new?title=chess%3A%20h7g7&body=Chess%20move%3A%20%60h7g7%60%0A%0AClick%20%2A%2ACreate%20new%20issue%2A%2A%20to%20play%20this%20move.), [H6](https://github.com/Krzys3n/Krzys3n/issues/new?title=chess%3A%20h7h6&body=Chess%20move%3A%20%60h7h6%60%0A%0AClick%20%2A%2ACreate%20new%20issue%2A%2A%20to%20play%20this%20move.), [G6](https://github.com/Krzys3n/Krzys3n/issues/new?title=chess%3A%20h7g6&body=Chess%20move%3A%20%60h7g6%60%0A%0AClick%20%2A%2ACreate%20new%20issue%2A%2A%20to%20play%20this%20move.) |
 
-**Surrender votes (0)** [🏳️ Vote to surrender](https://github.com/Krzys3n/Krzys3n/issues/new?title=chess%3A%20surrender&body=Vote%20to%20surrender%20the%20current%20game.%0A%0AClick%20%2A%2ACreate%20new%20issue%2A%2A%20to%20submit%20your%20vote.)  
+**Surrender votes (1)** [🏳️ Vote to surrender](https://github.com/Krzys3n/Krzys3n/issues/new?title=chess%3A%20surrender&body=Vote%20to%20surrender%20the%20current%20game.%0A%0AClick%20%2A%2ACreate%20new%20issue%2A%2A%20to%20submit%20your%20vote.)  
 *If you feel that the position is lost, you can vote to surrender. If I see two votes in a row, I will reset the board and mark it as a win.*
 
 #### How to play
@@ -44,11 +44,11 @@ Feel free to share my profile with friends who know the rules of chess and team 
 
 | Move | Who |
 | :--- | :--- |
+| 🏳️ Surrender vote | [@Nlxtz](https://github.com/Nlxtz) |
 | D3 to D1 | [@Nlxtz](https://github.com/Nlxtz) |
 | C5 to C4 | [@Krzys3n](https://github.com/Krzys3n) |
 | D1 to D3 | [@Nlxtz](https://github.com/Nlxtz) |
 | F2 to B2 | [@Krzys3n](https://github.com/Krzys3n) |
-| G1 to D1 | [@Nlxtz](https://github.com/Nlxtz) |
 
 #### Guest Leaderboard
 

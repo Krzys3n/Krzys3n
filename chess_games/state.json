@@ -445,6 +445,10 @@
       "type": "move",
       "uci": "d3d1",
       "player": "Nlxtz"
+    },
+    {
+      "type": "surrender",
+      "player": "Nlxtz"
     }
   ],
   "leaderboard": {
@@ -464,7 +468,7 @@
     "guests": 0
   },
   "board_image": "chess_images/board_89_d3d1_9299303d.png",
-  "surrender_votes_count": 0,
-  "last_surrender_voter": null,
+  "surrender_votes_count": 1,
+  "last_surrender_voter": "Nlxtz",
   "game_number": 2
 }

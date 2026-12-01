@@ -1,5 +1,5 @@
 {
-  "fen": "3qr3/1p3p1k/3p2p1/pNpPr2n/P1P4p/5P2/1PB4P/2R3QK w - - 1 32",
+  "fen": "3qr3/1p3p1k/3p2p1/p1pPr2n/P1P4p/2N2P2/1PB4P/2R3QK b - - 2 32",
   "moves": [
     {
       "type": "move",
@@ -310,6 +310,11 @@
       "type": "move",
       "uci": "f6h5",
       "player": "Krzys3n"
+    },
+    {
+      "type": "move",
+      "uci": "b5c3",
+      "player": "Nlxtz"
     }
   ],
   "leaderboard": {
@@ -317,7 +322,7 @@
     "Shiro99x": 1,
     "Zafkieli": 1,
     "uriel346as": 1,
-    "Nlxtz": 10,
+    "Nlxtz": 11,
     "jbuczkowski-naoko": 1,
     "quetzelcoatlus": 2,
     "roscoe-sincero-sys": 4,
@@ -328,7 +333,7 @@
     "draws": 0,
     "guests": 0
   },
-  "board_image": "chess_images/board_62_f6h5_ee000686.png",
+  "board_image": "chess_images/board_63_b5c3_4c84e168.png",
   "surrender_votes_count": 0,
   "last_surrender_voter": null,
   "game_number": 2

@@ -1,12 +1,18 @@
 {
-  "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
-  "moves": [],
+  "fen": "rnbqkbnr/pppppppp/8/8/8/5N2/PPPPPPPP/RNBQKB1R b KQkq - 1 1",
+  "moves": [
+    {
+      "type": "move",
+      "uci": "g1f3",
+      "player": "Nlxtz"
+    }
+  ],
   "leaderboard": {
     "Mniok": 26,
     "Shiro99x": 1,
     "Zafkieli": 1,
     "uriel346as": 1,
-    "Nlxtz": 24,
+    "Nlxtz": 25,
     "jbuczkowski-naoko": 1,
     "quetzelcoatlus": 2,
     "roscoe-sincero-sys": 4,
@@ -17,7 +23,7 @@
     "draws": 0,
     "guests": 0
   },
-  "board_image": "chess_images/board_0_start_44be7a73.png",
+  "board_image": "chess_images/board_1_g1f3_8df740d1.png",
   "surrender_votes_count": 0,
   "last_surrender_voter": null,
   "game_number": 3

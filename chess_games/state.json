@@ -1,5 +1,5 @@
 {
-  "fen": "r2qkb1r/1p3ppp/p1b1pn2/2ppN3/2P5/1P2P3/PB1P1PPP/RN1Q1RK1 b kq - 1 9",
+  "fen": "r2qk2r/1p2bppp/p1b1pn2/2ppN3/2P5/1P2P3/PB1P1PPP/RN1Q1RK1 w kq - 2 10",
   "moves": [
     {
       "type": "move",
@@ -85,6 +85,11 @@
       "type": "move",
       "uci": "f3e5",
       "player": "quetzelcoatlus"
+    },
+    {
+      "type": "move",
+      "uci": "f8e7",
+      "player": "Krzys3n"
     }
   ],
   "leaderboard": {
@@ -103,7 +108,7 @@
     "draws": 0,
     "guests": 0
   },
-  "board_image": "chess_images/board_17_f3e5_fb319053.png",
+  "board_image": "chess_images/board_18_f8e7_dffba6ea.png",
   "surrender_votes_count": 0,
   "last_surrender_voter": null,
   "game_number": 3
